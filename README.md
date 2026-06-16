@@ -1,4 +1,4 @@
-# Syntecxhub_Student_perfomance_dashboard
+#Student_perfomance_dashboard
 📌 Project Title / Headline
 Student Performance Analysis Dashboard | Power BI, DAX & Data Visualization
 
